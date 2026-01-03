@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "tri-coach-mcp"
+version = "0.1.0"
+description = "AI Triathlon Coach MCP server with Interval.icu as system-of-record"
+authors = ["AI Coach"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+mcp = "^0.1.0"
+pydantic = "^2.7.0"
+requests = "^2.32.0"
+tenacity = "^8.2.3"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+

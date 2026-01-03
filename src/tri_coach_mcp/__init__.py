@@ -1,0 +1,2 @@
+"""TriCoach MCP package."""
+
